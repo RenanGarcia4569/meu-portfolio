@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal de desenvolvimento web e tecnologia.">
+  <title>Portfólio - Renan Garcia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio">&lt;Dev/&gt;</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Alternar modo claro e escuro">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-text">
+        <p class="eyebrow">PORTFÓLIO ACADÊMICO</p>
+        <h1>Olá, eu sou <span>Renan Garcia</span>.</h1>
+        <h2>Estudante de Ciência da Computação focado em Programação.</h2>
+        <p>
+          Sou estudante de <strong>Ciência da Computação</strong> e estou desenvolvendo
+          conhecimentos em programação, tecnologia e criação de soluções digitais.
+          Meu objetivo é transformar aprendizado em projetos práticos.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projetos">Ver projetos</a>
+          <a class="btn secondary" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="code-window">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <pre><code>const estudante = {
+  nome: "Renan Garcia",
+  curso: "Ciência da Computação",
+  foco: "Programação",
+  estudando: ["HTML","CSS","JavaScript"],
+  objetivo: "Evoluir 🚀"
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container">
+        <p class="section-label">01 — SOBRE MIM</p>
+        <h2 class="section-title">Aprender, testar e criar.</h2>
+
+        <div class="about-grid">
+          <div>
+            <p>
+              Meu interesse por tecnologia está ligado à possibilidade de criar
+              soluções que facilitem tarefas e resolvam problemas reais.
+              Atualmente estou construindo minha base em desenvolvimento web
+              e buscando transformar os conteúdos da faculdade em experiências práticas.
+            </p>
+            <p>
+              Neste portfólio apresento projetos acadêmicos e experimentais,
+              mostrando minha evolução e as tecnologias que venho estudando.
+            </p>
+          </div>
+
+          <div class="skills">
+            <div class="skill"><strong>HTML</strong><span>Estrutura</span></div>
+            <div class="skill"><strong>CSS</strong><span>Design</span></div>
+            <div class="skill"><strong>JavaScript</strong><span>Interatividade</span></div>
+            <div class="skill"><strong>Git/GitHub</strong><span>Versionamento</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projetos">
+      <div class="container">
+        <p class="section-label">02 — PROJETOS</p>
+        <h2 class="section-title">Projetos e experiências.</h2>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>Portfólio Web</h3>
+            <p>
+              Site pessoal criado para aplicar HTML, CSS e JavaScript,
+              com layout responsivo e publicação pelo GitHub Pages.
+            </p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>Gestão Acadêmica</h3>
+            <p>
+              Proposta de mapeamento de um processo de gestão acadêmica,
+              identificando atores, etapas e regras de negócio.
+            </p>
+            <div class="tags"><span>Processos</span><span>Modelagem</span><span>SGE</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3>App Mobile para ERP</h3>
+            <p>
+              Conceito de uma aplicação mobile/PWA para facilitar o acesso
+              a tarefas operacionais de um sistema ERP.
+            </p>
+            <div class="tags"><span>React</span><span>PWA</span><span>Node.js</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container">
+        <p class="section-label">03 — CONTATO</p>
+        <h2 class="section-title">Vamos conversar?</h2>
+
+        <div class="contact-grid">
+          <div>
+            <p>
+              Para oportunidades acadêmicas, projetos e assuntos profissionais,
+              você pode me encontrar nos canais abaixo:
+            </p>
+            <div class="contact-links">
+              <a href="https://github.com/RenanGarcia4569" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/renan-garcia-923872365/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="mailto:renangarcia4569@gmail.com">E-mail ↗</a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" placeholder="Seu nome" required>
+
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="seu@email.com" required>
+
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" placeholder="Escreva uma mensagem..." required></textarea>
+
+            <button class="btn primary" type="submit">Enviar mensagem</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Renan Garcia. Projeto acadêmico desenvolvido com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <button id="topButton" class="top-button" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
